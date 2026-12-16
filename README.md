@@ -45,7 +45,7 @@ The repository holds four items at its root:
     └── *.csv                                 # tables from each part (partB_*, partC_*, partD_*, partE_*)
 ```
 
-**Where the backbone and feature files are:** both are in `data/`. The feature file holds the pooled 1,664-number DenseNet-169 vector for every MURA image, extracted once from the shared backbone, so this notebook never re-runs the backbone or needs the raw images. From the backbone checkpoint only the 14-class linear head is used, as the single-pass softmax baseline.
+**Where the backbone and feature files are:** Download the data.zip file from 'DenseNet Feature Backbone' under 'Releases', and place the 4 files within into `data/`. The feature file holds the pooled 1,664-number DenseNet-169 vector for every MURA image, extracted once from the shared backbone, so this notebook never re-runs the backbone or needs the raw images. From the backbone checkpoint only the 14-class linear head is used, as the single-pass softmax baseline.
 
 > The feature file (~130 MB) is above GitHub's 100 MB limit for ordinary files, so it needs Git LFS (`git lfs install`, then pull as usual).
 
