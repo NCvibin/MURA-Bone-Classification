@@ -1,4 +1,4 @@
 # MURA-Bone-Classification
-Download the data.zip file from the 'DenseNet Feature Backbone' in 'Releases'. >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Download the data.zip file from the 'DenseNet Feature Backbone' in 'Releases'. >>>>>>>>>>>>>>>>>>>>>>>
 
 Please refer to the READMEs of Algorithms 2 and 3 for further setup instructions.
